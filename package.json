@@ -1,0 +1,14 @@
+{
+  "name": "mermaid-cli-via-npm-diagram-testing",
+  "version": "1.0.0",
+  "description": "Generating mermaid diagrams via mermaid-cli(npm package)",
+  "scripts": {
+    "render": "mmdc -i diagram.mmd -o render.svg",
+    "render-dark": "mmdc -i diagram.mmd -o render-dark.svg -t dark -b transparent",
+    "convert": "mmdc -i readme_mermaid_code.md -o convert.md",
+    "mmdc": "mmdc"
+  },
+  "dependencies": {
+    "@mermaid-js/mermaid-cli": "^11.12.0"
+  }
+}
